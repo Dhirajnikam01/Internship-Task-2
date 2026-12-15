@@ -16,12 +16,15 @@ The objective of this project is to analyze customer purchasing behavior and cla
 ## RFM Analysis
 
 ### Recency (R)
+
 Measures how recently a customer made a purchase or interacted with the business.
 
 ### Frequency (F)
+
 Measures how often a customer makes a purchase or interacts with the business.
 
 ### Monetary Value (M)
+
 Measures how much money a customer spends within a given period.
 
 ## Dashboard Features
@@ -50,13 +53,23 @@ The dashboard categorizes customers into different segments such as:
 - Cannot Lose Them
 - Lost Customers
 
+## Dashboard Screenshots
+
+### Customer Demographics
+
+![Customer Demographics](Screenshot%202026-12-15%20164749.png)
+
+### Customer Segmentation - RFM Analysis
+
+![Customer Segmentation](Screenshot%202026-12-15%20164803.png)
+
+### Customer Details
+
+![Customer Details](Screenshot%202026-12-15%20164814.png)
+
 ## Project File
 
 The Power BI dashboard file is included in this repository.
-
-## Screenshots
-
-Screenshots of the dashboard are included in this repository.
 
 ## Conclusion
 
